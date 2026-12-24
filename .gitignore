@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+work/
+*.step
+*.stp
+*.dxf
+*.FCStd
+*.zip

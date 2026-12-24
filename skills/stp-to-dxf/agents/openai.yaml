@@ -1,0 +1,4 @@
+interface:
+  display_name: "STP 转可编辑 DXF 工程图"
+  short_description: "从单件或批量 STEP 模型生成分层工程图，检查投影、尺寸和可编辑性"
+  default_prompt: "使用 $stp-to-dxf 按当前项目的模型和样图制作可编辑 DXF 工程图，先试绘代表件，再逐件校验并列出待确认项。"
